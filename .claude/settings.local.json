@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:fabricmc.net)",
+      "WebFetch(domain:docs.fabricmc.net)",
+      "WebFetch(domain:modrinth.com)",
+      "Bash(java -version)",
+      "Bash(javac -version)",
+      "Bash(./gradlew --version)",
+      "Bash(git fetch *)",
+      "Bash(git remote *)",
+      "Bash(git checkout *)",
+      "Bash(git cherry-pick *)",
+      "Bash(git add *)"
+    ]
+  }
+}

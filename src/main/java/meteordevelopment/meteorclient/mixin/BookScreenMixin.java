@@ -44,17 +44,13 @@ public abstract class BookScreenMixin extends Screen {
     @Shadow
     private int currentPage;
 
-<<<<<<< HEAD
     @Shadow
-    protected abstract void goToNextPage();
+    protected abstract void pageForward();
 
     @Shadow
-    protected abstract void goToPreviousPage();
+    protected abstract void pageBack();
 
-    public BookScreenMixin(Text title) {
-=======
     public BookScreenMixin(Component title) {
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
         super(title);
     }
 
@@ -121,8 +117,8 @@ public abstract class BookScreenMixin extends Screen {
     public boolean mouseScrolled(double mouseX, double mouseY, double horizontalAmount, double verticalAmount) {
         if (verticalAmount == 0) return super.mouseScrolled(mouseX, mouseY, horizontalAmount, verticalAmount);
 
-        if (verticalAmount < 0) this.goToNextPage();    // scroll down
-        else this.goToPreviousPage();                   // scroll up
+        if (verticalAmount < 0) this.pageForward();    // scroll down
+        else this.pageBack();                          // scroll up
         return true;
     }
 }

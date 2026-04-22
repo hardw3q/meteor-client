@@ -103,9 +103,9 @@ sourceSets {
 }
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_25
-    targetCompatibility = JavaVersion.VERSION_25
-    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    sourceCompatibility = JavaVersion.VERSION_26
+    targetCompatibility = JavaVersion.VERSION_26
+    toolchain.languageVersion = JavaLanguageVersion.of(26)
 
     if (System.getenv("CI")?.toBoolean() == true) {
         withSourcesJar()

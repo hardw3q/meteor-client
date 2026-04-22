@@ -6,16 +6,10 @@
 package meteordevelopment.meteorclient.mixin;
 
 import it.unimi.dsi.fastutil.io.FastByteArrayOutputStream;
-<<<<<<< HEAD
 import meteordevelopment.meteorclient.MeteorClient;
-import net.minecraft.client.gui.screen.Screen;
-import net.minecraft.client.gui.screen.ingame.BookEditScreen;
-import net.minecraft.client.gui.widget.ButtonWidget;
-=======
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.BookEditScreen;
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
 import net.minecraft.nbt.*;
 import net.minecraft.network.chat.Component;
 import org.lwjgl.glfw.GLFW;
@@ -41,19 +35,15 @@ public abstract class BookEditScreenMixin extends Screen {
     @Shadow private int currentPage;
 
     @Shadow
-    protected abstract void updatePageContent();
-
-<<<<<<< HEAD
-    @Shadow
-    protected abstract void openNextPage();
+    private void updatePageContent() {}
 
     @Shadow
-    protected abstract void openPreviousPage();
+    private void pageForward() {}
 
-    public BookEditScreenMixin(Text title) {
-=======
+    @Shadow
+    private void pageBack() {}
+
     public BookEditScreenMixin(Component title) {
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
         super(title);
     }
 
@@ -131,8 +121,8 @@ public abstract class BookEditScreenMixin extends Screen {
     public boolean mouseScrolled(double mouseX, double mouseY, double horizontalAmount, double verticalAmount) {
         if (verticalAmount == 0) return super.mouseScrolled(mouseX, mouseY, horizontalAmount, verticalAmount);
 
-        if (verticalAmount < 0) this.openNextPage();    // scroll down
-        else this.openPreviousPage();                   // scroll up
+        if (verticalAmount < 0) this.pageForward();    // scroll down
+        else this.pageBack();                          // scroll up
         return true;
     }
 }

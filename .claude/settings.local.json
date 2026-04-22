@@ -11,7 +11,24 @@
       "Bash(git remote *)",
       "Bash(git checkout *)",
       "Bash(git cherry-pick *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "WebFetch(domain:maven.fabricmc.net)",
+      "Read(//c/Program Files/Java//**)",
+      "Read(//c/Program Files/BellSoft//**)",
+      "Bash(./gradlew build *)",
+      "Bash(./gradlew compileJava)",
+      "WebFetch(domain:fabricmc.docs.concern.i.ng)",
+      "Bash(jar tf *)",
+      "Bash(xargs -I{} sh -c 'jar tf \"{}\" 2>/dev/null | grep -l \"BookViewScreen\"')",
+      "Bash(javap -p \"/c/Users/andreypankov/.gradle/caches/fabric-loom/26.1.2/minecraft-client.jar!/net/minecraft/client/gui/screens/inventory/BookViewScreen.class\")",
+      "Bash(cd /tmp)",
+      "Bash(cp \"/c/Users/andreypankov/.gradle/caches/fabric-loom/26.1.2/minecraft-client.jar\" mc.jar)",
+      "Bash(jar xf *)",
+      "Bash(javap -p \"net/minecraft/client/gui/screens/inventory/BookViewScreen.class\")",
+      "Bash(javap -p \"/tmp/net/minecraft/client/gui/screens/inventory/BookViewScreen.class\")",
+      "Bash(javap -p \"net/minecraft/client/gui/screens/inventory/BookEditScreen.class\")",
+      "Bash(javap -p \"/tmp/net/minecraft/client/gui/screens/inventory/BookEditScreen.class\")",
+      "Bash(git commit -m ' *)"
     ]
   }
 }

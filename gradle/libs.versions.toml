@@ -1,11 +1,11 @@
 [versions]
 # Fabric (https://fabricmc.net/develop)
-minecraft = "26.1"
+minecraft = "26.1.2"
 fabric-loader = "0.18.4"
-fabric-api = "0.144.3+26.1"
-fabric-api-base = "2.0.3+ece0632359"
-fabric-resource-loader-v1 = "2.0.9+d871b99e59"
-fabric-renderer-indigo = "6.0.12+b3ba4c7a50"
+fabric-api = "0.146.1+26.1.2"
+fabric-api-base = "2.0.3+ece063234c"
+fabric-resource-loader-v1 = "2.0.9+d871b99e4c"
+fabric-renderer-indigo = "8.0.3+a6be36ef4c"
 
 # Plugins
 # Loom (https://github.com/FabricMC/fabric-loom)
@@ -15,15 +15,11 @@ loom = "1.15.5"
 # Baritone (https://github.com/MeteorDevelopment/baritone)
 baritone = "1.21.11-SNAPSHOT"
 # Sodium (https://github.com/CaffeineMC/sodium-fabric)
-<<<<<<< HEAD
-sodium = "mc1.21.11-0.8.7-fabric"
-=======
-sodium = "mc26.1-0.8.7-fabric"
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
+sodium = "mc26.1.1-0.8.9-fabric"
 # Lithium (https://github.com/CaffeineMC/lithium-fabric)
-lithium = "mc26.1-0.22.0-fabric"
+lithium = "mc26.1.1-0.23.0-fabric"
 # Iris (https://github.com/IrisShaders/Iris)
-iris = "1.10.7+26.1-fabric"
+iris = "1.10.9+26.1-fabric"
 # ModMenu (https://github.com/TerraformersMC/ModMenu)
 modmenu = "18.0.0-alpha.7"
 # Orbit (https://github.com/MeteorDevelopment/orbit)

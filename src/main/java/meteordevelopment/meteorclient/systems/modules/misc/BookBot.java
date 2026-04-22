@@ -284,11 +284,7 @@ public class BookBot extends Module {
             List<FormattedText> wrappedLines = mc.font.splitIgnoringLanguage(Component.literal(text.toString()), 114);
             processLinesToPages(wrappedLines, pages, filteredPages, maxPages);
         } else {
-<<<<<<< HEAD
-=======
             // Non-word-wrapping logic
-            StringSplitter.WidthProvider widthRetriever = ((TextHandlerAccessor) mc.font.getSplitter()).meteor$getWidthProvider();
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
             int pageIndex = 0;
             final StringBuilder page = new StringBuilder();
 
@@ -297,17 +293,10 @@ public class BookBot extends Module {
                     page.appendCodePoint(chars.nextInt());
                 }
 
-<<<<<<< HEAD
-                if (!page.isEmpty()) {
-                    String builtPage = page.toString();
-                    filteredPages.add(RawFilteredPair.of(Text.of(builtPage)));
-                    pages.add(builtPage);
-=======
                 // Reached end of page
-                if (lineIndex == 14) {
+                if (!page.isEmpty()) {
                     filteredPages.add(Filterable.passThrough(Component.nullToEmpty(page.toString())));
                     pages.add(page.toString());
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
                     page.setLength(0);
                 }
 
@@ -323,7 +312,7 @@ public class BookBot extends Module {
      */
     private void writePaperMcBook() {
         ArrayList<String> pages = new ArrayList<>();
-        ArrayList<RawFilteredPair<Text>> filteredPages = new ArrayList<>();
+        ArrayList<Filterable<Component>> filteredPages = new ArrayList<>();
         final StringBuilder page = new StringBuilder();
 
         PrimitiveIterator.OfInt oneByte = random.ints(0x21, 0x80).iterator();
@@ -350,18 +339,10 @@ public class BookBot extends Module {
                 }
             }
 
-<<<<<<< HEAD
             String builtPage = page.toString();
-            filteredPages.add(RawFilteredPair.of(Text.of(builtPage)));
+            filteredPages.add(Filterable.passThrough(Component.nullToEmpty(builtPage)));
             pages.add(builtPage);
             page.setLength(0);
-=======
-            // No more characters, end current page
-            if (!page.isEmpty() && pageIndex != maxPages) {
-                filteredPages.add(Filterable.passThrough(Component.nullToEmpty(page.toString())));
-                pages.add(page.toString());
-            }
->>>>>>> f99f5c3da (Update 26.1 port with latest GUI fixes)
         }
 
         createBook(pages, filteredPages);
